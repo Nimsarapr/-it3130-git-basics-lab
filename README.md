@@ -6,3 +6,6 @@ This repository demonstrates a basic Git workflow for IT3130.
 - README.md - project documentation
 ## Commands practised
 git init, git status, git add, git diff, git commit, git log, git remote, git push
+
+## What I learned
+I learned how to use Git staging area, local repository commits, and how to push code securely to GitHub.
